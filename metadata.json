@@ -1,0 +1,9 @@
+
+{
+  "name": "LinguaBot",
+  "description": "A comprehensive content creation suite powered by Gemini. Features include AI blog writing, image generation, translation, and persistent project management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
