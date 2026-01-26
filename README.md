@@ -1,122 +1,59 @@
-# Linguabot
+Linguabot – Creative Writing AI
 
-Linguabot is an emotion analysis application that uses natural language processing (NLP) techniques to analyze text and identify underlying emotions. The app is designed to help users better understand sentiment, emotional tone, and patterns in written communication.
+Linguabot is an AI-powered content generation tool designed to create high-quality creative writing outputs such as stories and poems. Built using Google AI Studio, Linguabot allows users to generate content based on specific parameters like theme, style, tone, or length.
 
-Whether used for learning, experimentation, or real-world applications, Linguabot demonstrates how language data can be transformed into meaningful emotional insights.
+Note: Linguabot is specialized for creative writing. It is optimized to produce imaginative and engaging outputs rather than general AI answers.
 
----
+Features
 
-## Features
+Creative writing generation: Generate stories, poems, and other literary content with user-defined parameters.
 
-* Emotion detection from text input
-* Analysis of emotional tone and sentiment
-* Clean and simple user interface
-* Fast text processing and results
-* Scalable design for future enhancements
+Customizable prompts: Users can specify themes, characters, tones, or formats to guide the AI output.
 
----
+High-quality outputs: Optimized to produce coherent, creative, and contextually rich writing.
 
-## How It Works
+No-code AI integration: Built entirely with Google AI Studio for easy deployment and rapid iteration.
 
-Linguabot processes user-provided text and applies language analysis techniques to evaluate emotional indicators such as word choice, phrasing, and sentiment patterns. Based on this analysis, the app classifies emotions and presents the results in an easy-to-understand format.
+Portfolio-ready: Suitable for showcasing AI-assisted creative writing tools.
 
----
+Example Usage
 
-## Tech Stack
+User Prompt: Write a short poem about a lonely robot in space, using a melancholic tone.
+Linguabot Output:
+“Among the stars, I drift alone…
+A metal heart that seeks a home…”
 
-* Platform: Google AI Studio
-* Model: Google Gemini (used for emotion and sentiment analysis)
-* Prompt Engineering: Custom prompts for emotion detection and analysis
-* Frontend: Web-based interface (HTML, CSS, JavaScript)
-* Backend / Logic: Google AI Studio workflows
-* Version Control: Git & GitHub
+User Prompt: Generate a 200-word fantasy story about a hidden city beneath the ocean.
+Linguabot Output: (AI generates story based on user parameters.)
 
----
+Platforms & Tools Used
 
-## Installation
+Google AI Studio: For AI content generation and prompt handling.
 
-1. Clone the repository:
+Frontend: Landbot or web interface (if applicable) to input parameters.
 
-   ```bash
-   git clone https://github.com/your-username/linguabot.git
-   ```
+No-code integration: Simplifies deployment and iteration for creative applications.
 
-2. Navigate to the project directory:
+How to Use
 
-   ```bash
-   cd linguabot
-   ```
+Open the Linguabot interface (Landbot or web link).
 
-3. Install dependencies:
+Select the type of content: story, poem, or custom creative format.
 
-   ```bash
-   npm install
-   # or
-   pip install -r requirements.txt
-   ```
+Provide parameters (theme, tone, style, length, etc.).
 
-4. Run the application:
+Click Generate and receive a high-quality AI-written output.
 
-   ```bash
-   npm start
-   # or
-   python app.py
-   ```
+Extending Linguabot
 
----
+Add new creative formats like scripts, lyrics, or interactive storytelling.
 
-## Usage
+Enhance parameter options for style, genre, or narrative complexity.
 
-1. Launch the application.
-2. Enter or paste text into the input field.
-3. Submit the text for analysis.
-4. View the detected emotions and sentiment results.
+Integrate with external platforms (portfolio, blogs, or social media) for publishing outputs.
 
----
+License
 
-## Project Structure
-
-```
-linguabot/
-│── src/
-│── public/
-│── app.py / index.js
-│── README.md
-│── requirements.txt / package.json
-```
-
----
-
-## Future Improvements
-
-* Support for multiple languages
-* Emotion intensity scoring
-* Visual emotion breakdown (charts/graphs)
-* User authentication and saved analysis history
-* API integration for external applications
-
----
-
-## Contributing
-
-Contributions are welcome. If you would like to improve Linguabot:
-
-1. Fork the repository
-2. Create a new branch
-3. Commit your changes
-4. Open a pull request
-
----
-
-## License
-
-This project is licensed under the MIT License. You are free to use, modify, and distribute this software.
-
----
-
-## Author
-
-Developed by Nandi Zulu
-
-If you have any feedback or suggestions, feel free to open an issue or reach out.
+This project is licensed under the MIT License – see the LICENSE
+ file for details.
 
